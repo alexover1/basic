@@ -1,0 +1,4 @@
+10 I = 1
+20 PRINT "TEST "; I
+30 I = I + 1
+40 IF I<11 GOTO 20
